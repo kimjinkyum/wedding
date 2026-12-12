@@ -20,11 +20,11 @@
 
 ## 디자인
 - 톤: 크림 모눈종이 배경(#fffdf4), 파랑 #245cff, 노랑 스티커 #ffe556
-- 글꼴: Space Grotesk(영문), Gowun Dodum(본문), Nanum Pen Script(손글씨), Allura(인트로 필기체)
+- 글꼴: Space Grotesk(영문), Gowun Dodum(본문), Nanum Pen Script(손글씨), Caveat 600(인트로 손글씨)
 - 사용자 취향: 쨍한 원색 싫어함. 은은하고 세련된 톤 선호. 레퍼런스는 salondeletter.com 샘플(robots 차단이라 WebFetch 안 됨, 내장 브라우저로 볼 것).
 
 ## 인트로 (2026-12 추가)
-- 메인 사진을 어둡게(#3a302c, 58%) 깔고 "We're getting / Married!"를 소프트 허니색(#f1dca0) Allura로 한 줄씩 써지게 함 → 3.5초 뒤 페이드아웃하며 전체 화면 높이 표지로 이어짐 → 낙서·스티커 등장.
+- 메인 사진을 어둡게(#3a302c, 58%) 깔고 "We're getting / married!"를 소프트 허니색(#f1dca0) Caveat 600으로 한 줄씩 써지게 함 (대문자 M이 어색해서 소문자 married. 필기체(Allura)는 "너무 필기체"라 탈락. 크기는 l1 19vw / l2 22vw로 거의 최대, nowrap) → 3.5초 뒤 페이드아웃하며 전체 화면 높이 표지로 이어짐 → 낙서·스티커 등장.
 - 써지는 효과는 반드시 CSS `clip-path: inset()` 애니메이션으로 할 것. SVG clipPath + SMIL 방식은 아이폰/카카오톡 브라우저에서 글씨가 먼저 다 보였다가 써지는 버그가 있었음.
 - 폰트 로드(최대 1.8초 대기) 후 `#intro.go` 클래스를 붙여 애니메이션 시작.
 
